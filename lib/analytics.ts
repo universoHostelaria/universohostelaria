@@ -13,10 +13,13 @@ declare global {
   interface Window { dataLayer?: unknown[]; gtag?: Gtag }
 }
 
-export function gtag(...args: unknown[]) {
+export function gtag(..._args: unknown[]) {
   if (typeof window === 'undefined') return
   window.dataLayer = window.dataLayer || []
-  window.dataLayer.push(args)
+  // gtag.js solo procesa el objeto `arguments`: un array se ignora en silencio
+  // (así se perdieron consentimiento y conversiones hasta el 30/11/2026)
+  // eslint-disable-next-line prefer-rest-params
+  window.dataLayer.push(arguments)
 }
 
 export function grantConsent() {
