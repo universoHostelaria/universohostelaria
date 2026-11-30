@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation'
 import { useCart } from './CartContext'
 import type { CartItem } from './CartContext'
 import { priceConIva, formatEUR, IVA } from '@/lib/price'
+import PhoneLine from './PhoneLine'
 import styles from './SolicitudModal.module.css'
 
 type Props = { onClose: () => void }
@@ -180,6 +181,7 @@ export default function SolicitudModal({ onClose }: Props) {
               + Añadir negocio, ciudad o comentarios (opcional)
             </button>
           )}
+          <PhoneLine label="¿Prefieres llamar? Te atendemos en el" />
         </div>
 
         <div className={styles.footer}>

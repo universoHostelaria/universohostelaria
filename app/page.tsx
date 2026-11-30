@@ -3,6 +3,7 @@ import './homepage.css'
 import ProductShowcase from '@/components/ui/ProductShowcase'
 import HeroTilt from '@/components/ui/HeroTilt'
 import FlowcodeCredit from '@/components/layout/FlowcodeCredit'
+import PhoneLine from '@/components/ui/PhoneLine'
 import { getHomeContent } from '@/lib/home-content-server'
 import { supabase, type Product } from '@/lib/supabase'
 
@@ -291,6 +292,7 @@ export default async function HomePage() {
             <p className="fb-desc">{c.footer.desc}</p>
             <div className="fb-c"><svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M7 1a4.5 4.5 0 0 1 4.5 4.5c0 3.5-4.5 8-4.5 8s-4.5-4.5-4.5-8A4.5 4.5 0 0 1 7 1z" stroke="rgba(255,255,255,.3)" strokeWidth="1.2"/></svg>{c.footer.location}</div>
             <div className="fb-c"><svg width="12" height="12" viewBox="0 0 14 14" fill="none"><rect x="1.5" y="3" width="11" height="8" rx="1.5" stroke="rgba(255,255,255,.3)" strokeWidth="1.2"/><path d="M1.5 5.5l5.5 3.5 5.5-3.5" stroke="rgba(255,255,255,.3)" strokeWidth="1.2"/></svg>{c.footer.email}</div>
+            <PhoneLine label="Tel." dark />
           </div>
           {c.footer.cols.map((col, i) => (
             <div key={i}>

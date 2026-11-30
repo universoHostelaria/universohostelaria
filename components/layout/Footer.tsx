@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import styles from './Footer.module.css'
 import FlowcodeCredit from './FlowcodeCredit'
+import PhoneLine from '@/components/ui/PhoneLine'
 
 export default function Footer() {
   return (
@@ -18,6 +19,7 @@ export default function Footer() {
           <div className={styles.contact}>
             <span>✉️</span> <a href="mailto:hola@universohosteleria.es" style={{ color: 'inherit' }}>hola@universohosteleria.es</a>
           </div>
+          <PhoneLine label="📞" dark />
         </div>
         <div>
           <div className={styles.colLabel}>Catálogo</div>

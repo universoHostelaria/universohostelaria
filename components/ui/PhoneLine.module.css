@@ -1,0 +1,16 @@
+.line {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 10px;
+  margin-top: 12px; font-size: 13px; color: #666;
+}
+.label { color: #888; }
+.number { font-weight: 600; color: #111; user-select: all; white-space: nowrap; letter-spacing: .01em; }
+.copy {
+  border: 1px solid #D8D8D8; background: #fff; color: #111; border-radius: 999px;
+  padding: 3px 10px; font: inherit; font-size: 12px; cursor: pointer;
+}
+.copy:hover { border-color: #111; }
+
+.dark { justify-content: flex-start; color: rgba(255,255,255,.6); }
+.dark .label { color: rgba(255,255,255,.5); }
+.dark .number { color: #fff; }
+.dark .copy { background: transparent; color: #fff; border-color: rgba(255,255,255,.3); }
