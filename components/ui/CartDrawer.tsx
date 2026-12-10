@@ -4,7 +4,6 @@ import { useCart } from './CartContext'
 import SolicitudModal from './SolicitudModal'
 import { priceConIva, formatEUR, IVA } from '@/lib/price'
 import { trackWhatsApp } from '@/lib/analytics'
-import PhoneLine from './PhoneLine'
 import styles from './CartDrawer.module.css'
 
 const WA = 'https://wa.me/34665953186?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería.'
@@ -123,7 +122,6 @@ export default function CartDrawer() {
               </svg>
               Enviar solicitud
             </button>
-            <PhoneLine />
           </div>
         )}
       </div>

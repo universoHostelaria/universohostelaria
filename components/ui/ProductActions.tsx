@@ -4,7 +4,6 @@ import { useCart } from './CartContext'
 import type { Product } from '@/lib/supabase'
 import { priceConIva, formatEUR } from '@/lib/price'
 import { waProductUrl } from '@/lib/whatsapp'
-import PhoneLine from './PhoneLine'
 import styles from './ProductActions.module.css'
 
 type Props = { product: Product }
@@ -98,7 +97,6 @@ export default function ProductActions({ product: p }: Props) {
         </svg>
         Pedir presupuesto por WhatsApp
       </a>
-      <PhoneLine />
 
       {/* Trust */}
       <div className={styles.trust}>
