@@ -220,7 +220,7 @@ export default async function ProductPage({ params }: Props) {
               Colores, cantidades, plazos de entrega, configuración del espacio.
             </p>
           </div>
-          <Link href="https://wa.me/34665953186?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería." target="_blank" rel="noopener noreferrer" className={styles.stripBtn}>
+          <Link href="https://wa.me/5521999869645?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería." target="_blank" rel="noopener noreferrer" className={styles.stripBtn}>
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
               <rect x="2" y="4" width="12" height="10" rx="1.5" stroke="white" strokeWidth="1.4"/>
               <path d="M2 7h12M5 2v4M11 2v4" stroke="white" strokeWidth="1.4" strokeLinecap="round"/>

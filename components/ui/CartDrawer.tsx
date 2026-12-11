@@ -6,7 +6,7 @@ import { priceConIva, formatEUR, IVA } from '@/lib/price'
 import { trackWhatsApp } from '@/lib/analytics'
 import styles from './CartDrawer.module.css'
 
-const WA = 'https://wa.me/34665953186?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería.'
+const WA = 'https://wa.me/5521999869645?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería.'
 
 export default function CartDrawer() {
   const { items, isOpen, closeCart, removeItem, updateQty, total, count } = useCart()

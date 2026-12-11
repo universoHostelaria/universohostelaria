@@ -54,7 +54,7 @@ export type HomeContent = {
 }
 
 const WA =
-  'https://wa.me/34665953186?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería.'
+  'https://wa.me/5521999869645?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista%20de%20Universo%20Hostelería.'
 
 export const DEFAULT_HOME_CONTENT: HomeContent = {
   seo: {

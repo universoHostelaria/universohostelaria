@@ -44,7 +44,7 @@ export default function GraciasPage({ searchParams }: Props) {
         <div className={styles.actions}>
           <Link href="/catalog" className="btn btn-ol">Seguir viendo el catálogo</Link>
           <Link
-            href="https://wa.me/34665953186?text=Hola%2C%20acabo%20de%20enviar%20una%20solicitud%20de%20presupuesto%20en%20la%20web."
+            href="https://wa.me/5521999869645?text=Hola%2C%20acabo%20de%20enviar%20una%20solicitud%20de%20presupuesto%20en%20la%20web."
             target="_blank"
             rel="noopener noreferrer"
             className={styles.wa}

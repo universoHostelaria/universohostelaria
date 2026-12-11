@@ -1,6 +1,6 @@
 import { SITE_URL } from '@/lib/seo'
 
-export const WA_NUMBER = '34665953186'
+export const WA_NUMBER = '5521999869645'
 
 // Enlace de WhatsApp con el producto ya escrito en el mensaje
 export function waProductUrl(p: { id: string; name: string }) {

@@ -241,7 +241,7 @@ export default function CatalogClient({ filterOptions, initial }: { filterOption
         ) : products.length === 0 ? (
           <div className={styles.empty}>
             <div className={styles.emptyTitle}>SIN RESULTADOS</div>
-            <p>Prueba cambiando los filtros o <Link href="https://wa.me/34665953186?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista." target="_blank" rel="noopener noreferrer" style={{color:'#2B6FD4'}}>habla con el especialista</Link>.</p>
+            <p>Prueba cambiando los filtros o <Link href="https://wa.me/5521999869645?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista." target="_blank" rel="noopener noreferrer" style={{color:'#2B6FD4'}}>habla con el especialista</Link>.</p>
           </div>
         ) : (
           <div className={`${styles.grid} ${
@@ -340,7 +340,7 @@ function SpecialistCard() {
           Un especialista te ayuda a encontrar el mobiliario ideal para tu proyecto.
         </p>
       </div>
-      <Link href="https://wa.me/34665953186?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista." target="_blank" rel="noopener noreferrer" className={styles.specBtn}>
+      <Link href="https://wa.me/5521999869645?text=Hola%2C%20me%20gustar%C3%ADa%20hablar%20con%20un%20especialista." target="_blank" rel="noopener noreferrer" className={styles.specBtn}>
         <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 3.5h11a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H7l-3 2.5v-2.5H2.5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" stroke="white" strokeWidth="1.4" strokeLinejoin="round"/></svg>
         Hablar con un especialista
       </Link>
